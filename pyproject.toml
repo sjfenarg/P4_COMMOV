@@ -1,0 +1,17 @@
+[project]
+name = "chirp-p4-commov"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "h5py>=3.15.1",
+    "ipywidgets>=8.1.8",
+    "jupyterlab>=4.5.1",
+    "matplotlib>=3.10.8",
+    "networkx>=3.6.1",
+    "numpy>=2.3.5",
+    "opencv-python>=4.11.0.86",
+    "scipy>=1.16.3",
+    "shapely>=2.1.2",
+]
